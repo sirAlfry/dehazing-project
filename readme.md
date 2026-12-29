@@ -1,5 +1,11 @@
 # Single Image Dehazing — Dark Channel Prior + Guided Filter
 
+> 🇬🇧 **In short:** removes haze from a single photo with the Dark Channel Prior and a Guided Filter, in Python and OpenCV. Tested on five benchmarks (1,130 images): average PSNR on SOTS indoor rises from 11.97 to 19.82 dB. The results also show where the method fails.
+
+![Prima e dopo: immagine con nebbia, risultato, immagine di riferimento e mappa di trasmissione](report/figures/qual_sots-indoor_mediana.jpg)
+
+_Da sinistra: con nebbia, risultato, riferimento, trasmissione stimata. È il caso mediano su SOTS indoor (dataset RESIDE, Li et al. 2019), non il migliore._
+
 Progetto per il corso **Elaborazione delle Immagini e Visione Artificiale (ELIVA)** — Università di Torino.
 
 ## Cosa fa questo progetto
